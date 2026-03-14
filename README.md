@@ -3,9 +3,9 @@
 Demo project for Doppler radar speed detection.
 
 ## Team structure
-- Hardware Team: radar module, amplification, ESP32 interfacing
-- Coder 1: radar signal processing, speed estimation, event generation
-- Coder 2: backend, database, notifications, event logging
+- Alejandro & Luca : radar module, amplification, ESP32 interfacing
+- Cristi: radar signal processing, speed estimation, event generation
+- Daria: backend, database, notifications, event logging
 
 ## Repository structure
 - docs/ - documentation
