@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.pio/
+.piolibdeps/
+*.log
+*.db
+*.sqlite3
+*.tmp
